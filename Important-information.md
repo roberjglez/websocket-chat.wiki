@@ -6,6 +6,7 @@ To run the rabbitmq server:
 - cd sbin
 - rabbitmq-service.bat start / rabbitmq-service.bat stop
 - rabbitmqctl status
+
 To enable rabbitmq interface:
 - cd C:\Program Files\RabbitMQ Server\rabbitmq_server-3.8.0
 - cd sbin
