@@ -13,8 +13,8 @@ To enable rabbitmq interface:
 - rabbitmq-plugins enable rabbitmq_management
 - go to: localhost:15672
 - login with:
-    user: guest
-    password: guest
+user: guest
+password: guest
     
 To enable STOMP plugin:
 - cd C:\Program Files\RabbitMQ Server\rabbitmq_server-3.8.0
